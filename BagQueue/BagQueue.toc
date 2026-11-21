@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Bag Queue
+## Notes: Buttons beside Clean Up Bags mark bag items for the bank, for selling or for mail. The next bank, vendor or Send Mail tab you open takes every marked item.
+## Author: ctjerm
+## Version: 1.0
+## Category: Inventory
+## IconTexture: Interface\Icons\Achievement_GuildPerk_MobileBanking
+## X-License: MIT
+## SavedVariablesPerCharacter: BagQueueMarks
+
+Marks.lua
+Bank.lua
+Vendor.lua
+Mail.lua
