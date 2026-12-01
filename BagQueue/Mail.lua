@@ -10,6 +10,7 @@ end
 ns.addKind({
     key = "Mail",
     icon = "Interface\\Icons\\Achievement_GuildPerk_GMail",
+    color = {0.94, 0.92, 0.86},
     cursor = "Interface\\Cursor\\Mail",
     title = "Mark for mail",
     tooltip = "Click, then click items to mark them for mail. Marked items attach when you open the Send Mail tab; you type the name and press Send.",

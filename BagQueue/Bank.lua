@@ -6,6 +6,7 @@ local ICON = "Interface\\Icons\\Achievement_GuildPerk_MobileBanking"
 ns.addKind({
     key = "Bank",
     icon = ICON,
+    color = {0.36, 0.74, 1.0},
     -- The game has no bank cursor, Pickup draws the same coin bag as selling, and it won't take an addon's own image,
     -- so the vault rides beside the hand to tell the bank apart.
     cursor = "Interface\\Cursor\\OpenHand",

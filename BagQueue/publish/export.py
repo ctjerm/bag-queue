@@ -24,6 +24,10 @@ if __name__ == "__main__":
                               *PUBLISHED_PATHS], cwd=REPO_FOLDER, capture_output=True, check=True).stdout
     subprocess.run(["tar", "-x", "-f", "-"], cwd=PUBLIC_FOLDER, input=archive, check=True)
     for source, target in ROOT_COPIES.items():
-        shutil.copyfile(PUBLIC_FOLDER / source, PUBLIC_FOLDER / target)
+        if source == "BagQueue/README.md":
+            text = (PUBLIC_FOLDER / source).read_text(encoding="utf-8")
+            (PUBLIC_FOLDER / target).write_text(text.replace("](publish/", "](BagQueue/publish/"), encoding="utf-8")
+        else:
+            shutil.copyfile(PUBLIC_FOLDER / source, PUBLIC_FOLDER / target)
     (PUBLIC_FOLDER / ".gitignore").write_bytes(b"dist/\n__pycache__/\n")
     print(f"Wrote {PUBLIC_FOLDER}. Commit the files there.")
